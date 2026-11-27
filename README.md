@@ -2,6 +2,8 @@
 
 A tiny macOS menu bar app that shows whether AWDL is on and switches it off with one click.
 
+![The AWDL Toggle menu, open from the menu bar](screenshot.png)
+
 ## Why
 
 AWDL (Apple Wireless Direct Link) is the peer-to-peer Wi-Fi link behind AirDrop, AirPlay, Sidecar and Universal Control. To keep it running, your Mac's Wi-Fi radio regularly leaves your network's channel. While it's away, your packets wait. On a video call or in a game, you feel that as lag.
